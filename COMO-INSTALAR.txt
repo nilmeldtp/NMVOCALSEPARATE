@@ -1,0 +1,22 @@
+NMSTEMS - COMO INSTALAR (Windows)
+
+1. Baixe o Python 3.11:
+   https://www.python.org/downloads/release/python-3119/
+   Escolha "Windows installer (64-bit)".
+2. Na primeira tela do instalador, marque "Add python.exe to PATH"
+   e clique em "Install Now".
+3. Extraia o ZIP do programa (botão direito > Extrair tudo).
+4. Dê dois cliques em INICIAR.bat. Na primeira vez ele baixa a IA
+   (alguns GB). Precisa de internet. Aguarde.
+5. O programa abre em http://127.0.0.1:5000
+   Não feche a janela preta enquanto estiver usando.
+
+ATALHO: botão direito no INICIAR.bat > Enviar para > Área de trabalho.
+
+PROBLEMAS
+- Python 3.13 ou mais novo não serve: instale a 3.11.
+- Instalação falhou no meio: apague a pasta "venv" e rode de novo.
+- Erro ao separar: veja o log.txt dentro da pasta "saidas".
+
+GitHub: https://github.com/nilmeldtp
+Instagram: @nilmeldtp
